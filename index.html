@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Subway Touch Runner</title>
+  <meta name="description" content="Jogo estilo Subway Surfers com suporte a teclado e touch para mobile." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <h1>Subway Touch Runner</h1>
+    <p class="instructions">Deslize na tela (esquerda/direita/cima) ou use teclado (A/D/W, setas, espaço).</p>
+
+    <section class="hud" aria-label="HUD do jogo">
+      <span id="score">Pontuação: 0</span>
+      <span id="best">Recorde: 0</span>
+      <button id="restart" hidden>Jogar novamente</button>
+    </section>
+
+    <div class="game-shell">
+      <canvas id="game" width="420" height="720" aria-label="Jogo estilo subway surfers para mobile"></canvas>
+      <div class="touch-hint">Touch ativo: arraste para controlar</div>
+    </div>
+
+    <section class="touch-controls" aria-label="Controles por toque">
+      <button id="touch-left" class="touch-btn">◀</button>
+      <button id="touch-jump" class="touch-btn touch-btn--jump">▲</button>
+      <button id="touch-right" class="touch-btn">▶</button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
